@@ -10,8 +10,8 @@ cask "co-op" do
 
   # The app updates itself through its signed feed.
   auto_updates true
-  depends_on macos: ">= :ventura"
   depends_on arch: :arm64
+  depends_on macos: :ventura
 
   app "co-op.app"
   # The app carries its own coop. This links it for a terminal, as the app's own
