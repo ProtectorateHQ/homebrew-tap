@@ -1,4 +1,4 @@
-cask "co-op" do
+cask "coop-app" do
   version "17.0.0"
   sha256 "f02cdd6236ba6deb7b7ac36ca12cda63126c95d803f4becec17785d982fe46df"
 
