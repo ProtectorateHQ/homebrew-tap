@@ -2,8 +2,7 @@ cask "co-op" do
   version "17.0.0"
   sha256 "f02cdd6236ba6deb7b7ac36ca12cda63126c95d803f4becec17785d982fe46df"
 
-  url "https://github.com/AndrewDryga/coop/releases/download/v#{version}/co-op-v#{version}-macos-arm64.dmg",
-      verified: "github.com/AndrewDryga/coop/"
+  url "https://github.com/AndrewDryga/coop/releases/download/v#{version}/co-op-v#{version}-macos-arm64.dmg"
   name "co:op"
   desc "Run coding agents in parallel, each in its own sandbox"
   homepage "https://coop.dryga.com/"
