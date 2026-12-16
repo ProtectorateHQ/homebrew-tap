@@ -10,23 +10,23 @@ class Coop < Formula
 
   on_macos do
     on_arm do
-      url "https://github.com/AndrewDryga/coop/releases/download/v17.0.0/coop_17.0.0_darwin_arm64.tar.gz"
-      sha256 "06098ae7e4308c4106e456eaade85ab86eed5f44753f3d5458cc7837f0e5de0e"
+      url "https://github.com/AndrewDryga/coop/releases/download/v18.0.0/coop_18.0.0_darwin_arm64.tar.gz"
+      sha256 "89e27ecbc00b95190aea6ef12e84da1cc5251a0097c8ea05c5c73e26951323c4"
     end
     on_intel do
-      url "https://github.com/AndrewDryga/coop/releases/download/v17.0.0/coop_17.0.0_darwin_amd64.tar.gz"
-      sha256 "980038d11b8ad37740c51478e640d5bdb3178291d3622a1dbf45600c1c867433"
+      url "https://github.com/AndrewDryga/coop/releases/download/v18.0.0/coop_18.0.0_darwin_amd64.tar.gz"
+      sha256 "f9160cf5d27b1cb94af3088dfd7a45be1e086e88a8d770ada12516d84267d503"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/AndrewDryga/coop/releases/download/v17.0.0/coop_17.0.0_linux_arm64.tar.gz"
-      sha256 "173a2e5244a8617fbc2ac3feef96eefefe6c5ef6e8cd353486434e5c89aa56f1"
+      url "https://github.com/AndrewDryga/coop/releases/download/v18.0.0/coop_18.0.0_linux_arm64.tar.gz"
+      sha256 "49e371c8b2421e085fa1c6c6d744f1288ec848a1565815cbd87a4ce0a5172bda"
     end
     on_intel do
-      url "https://github.com/AndrewDryga/coop/releases/download/v17.0.0/coop_17.0.0_linux_amd64.tar.gz"
-      sha256 "155c70c915ba6bedadb9add236c7383f54a6092935e6c9ce42d8c49f59cc3908"
+      url "https://github.com/AndrewDryga/coop/releases/download/v18.0.0/coop_18.0.0_linux_amd64.tar.gz"
+      sha256 "a72a549af04488088680bcfeb5ccaa31e7e2e21834a7dae029cc4b7e724e0d21"
     end
   end
 
@@ -39,8 +39,13 @@ class Coop < Formula
 
   def caveats
     <<~EOS
-      coop needs Git and Docker. Build the box image and test it:
+      coop needs Git and a container runtime. For Docker, run
         coop build --egress open && coop doctor
+
+      On Apple silicon with macOS 26 or later, you can use Apple Container
+      1.7.1 or a newer 1.x release. Start it and run
+        export COOP_RUNTIME=container
+        coop net setup && coop doctor
 
       The coop-app cask also links coop. Install one of the two.
     EOS
