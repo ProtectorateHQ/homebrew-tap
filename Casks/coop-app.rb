@@ -1,6 +1,6 @@
 cask "coop-app" do
-  version "20.0.4"
-  sha256 "f80a090698c75f4f9ab872a515e57c2c48a1cbe5076f6879341d3970fc561f90"
+  version "20.0.5"
+  sha256 "41024adbea0423086a8aa5275cc3c17e9f60446974ac424c056eea7619c1805b"
 
   url "https://github.com/AndrewDryga/coop/releases/download/v#{version}/co-op-v#{version}-macos-arm64.dmg"
   name "co:op"
