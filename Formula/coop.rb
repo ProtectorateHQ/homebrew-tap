@@ -10,23 +10,23 @@ class Coop < Formula
 
   on_macos do
     on_arm do
-      url "https://github.com/AndrewDryga/coop/releases/download/v20.0.3/coop_20.0.3_darwin_arm64.tar.gz"
-      sha256 "182d7f971c98b91631bc6c7ee3b3def16f0fde997b3201d9a8a9e03e3d1143a8"
+      url "https://github.com/AndrewDryga/coop/releases/download/v20.0.4/coop_20.0.4_darwin_arm64.tar.gz"
+      sha256 "2a7c4e78f659a4b3272616a3cf18c0a0dd2569d94c5225aa1770da0326d0ceab"
     end
     on_intel do
-      url "https://github.com/AndrewDryga/coop/releases/download/v20.0.3/coop_20.0.3_darwin_amd64.tar.gz"
-      sha256 "ad2b98bba8bee7cace7a5bd1302515d11f24be88d3d40b87b952e1ab262702ec"
+      url "https://github.com/AndrewDryga/coop/releases/download/v20.0.4/coop_20.0.4_darwin_amd64.tar.gz"
+      sha256 "314c89cb010d9a3a6ec8391b293dd494b8e67929da5e866902b08a38d8d76088"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/AndrewDryga/coop/releases/download/v20.0.3/coop_20.0.3_linux_arm64.tar.gz"
-      sha256 "056f7b3018ff03fff3201d3cd772fe978070b71a0516afa63f3672668207328d"
+      url "https://github.com/AndrewDryga/coop/releases/download/v20.0.4/coop_20.0.4_linux_arm64.tar.gz"
+      sha256 "96956998b9a1372ae7776126635608fce4d46e6c3e396d7d800602f2c304e7d7"
     end
     on_intel do
-      url "https://github.com/AndrewDryga/coop/releases/download/v20.0.3/coop_20.0.3_linux_amd64.tar.gz"
-      sha256 "eaa0a42551554f0a13a65e33e8e18bfdecb8fe030cd3d2809b040cb216442dc5"
+      url "https://github.com/AndrewDryga/coop/releases/download/v20.0.4/coop_20.0.4_linux_amd64.tar.gz"
+      sha256 "1a5dd4c4debd6079d6837e9abb16faeeb7975566fbc249b2292616beab792641"
     end
   end
 
